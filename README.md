@@ -15,7 +15,7 @@ cd libro_aprendizaje_profundo
 Instalar las dependencias y entorno virtual
 ```bash 
 python -m venv venv     # opcional
-source venv/bin/active  # opcional
+source venv/bin/active   # opcional
 pip install jupyter-book ghp-import
 ```
 

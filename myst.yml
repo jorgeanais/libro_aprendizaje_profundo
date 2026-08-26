@@ -43,6 +43,7 @@ project:
         - file: cap1/140_Optimizadores.ipynb
         - file: cap1/150_Ajustando_una_red.ipynb
         - file: cap1/160_horas_luz_chile.ipynb
+        - file: cap1/170_red_con_keras.ipynb
     - title: Redes Convolucionales
       children:
         - file: cap2/000_motivacion.md
