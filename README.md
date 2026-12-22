@@ -15,7 +15,7 @@ cd libro_aprendizaje_profundo
 Instalar las dependencias y entorno virtual
 ```bash 
 python -m venv venv     # opcional
-source venv/bin/activate   # opcional
+source venv/bin/active   # opcional
 pip install jupyter-book ghp-import
 ```
 
@@ -94,7 +94,7 @@ git git push
 
 ## Tema visual
 
-El diseño sigue la estética de [jorgeanais.cl](https://www.jorgeanais.cl) y está en `_theme/libro.css`, que se activa desde `myst.yml` (`site.options.style`). Los colores son variables al principio del archivo: el primer bloque es el tema claro y el segundo (`.dark`) el oscuro. Las fuentes (Departure Mono, IBM Plex Sans e IBM Plex Mono, licencia SIL OFL) van incrustadas al final.
+El diseño sigue la estética de [jorgeanais.cl](https://www.jorgeanais.cl) y está en `_theme/libro.css`, que se activa desde `myst.yml` (`site.options.style`). Los colores son variables al principio del archivo: el primer bloque es el tema claro y el segundo (`.dark`) el oscuro. Las fuentes (IBM Plex Sans e IBM Plex Mono, licencia SIL OFL) van incrustadas al final.
 
 ## Documentación
 
